@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:allium"
+  },
+  {
+   "item": "minecraft:poisonous_potato"
+  }
+ ],
+ "result": {
+  "id": "moonbound:wolfsbane",
+  "count": 2
+ }
+}

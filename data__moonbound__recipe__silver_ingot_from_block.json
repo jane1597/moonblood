@@ -1,0 +1,13 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "moonbound:silver_block"
+  }
+ ],
+ "result": {
+  "id": "moonbound:silver_ingot",
+  "count": 9
+ }
+}

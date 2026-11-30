@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:glass_bottle"
+  },
+  {
+   "item": "moonbound:wolfsbane"
+  },
+  {
+   "item": "moonbound:wolfsbane"
+  },
+  {
+   "item": "minecraft:golden_carrot"
+  }
+ ],
+ "result": {
+  "id": "moonbound:wolfsbane_tonic",
+  "count": 1
+ }
+}

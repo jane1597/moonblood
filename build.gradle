@@ -1,0 +1,49 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.78'
+}
+
+version = '1.1.0'
+group = 'com.moonbound'
+
+base {
+    archivesName = 'moonbound'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    mavenCentral()
+}
+
+neoForge {
+    version = project.neo_version
+}
+
+// All files live in one flat folder. Java files are compiled from here, and every file whose
+// name contains "__" is placed into the jar with "__" turned into "/" (so
+// assets__x__y.json becomes assets/x/y.json).
+sourceSets {
+    main {
+        java {
+            srcDirs = ['.']
+            include '*.java'
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+jar {
+    manifest {
+        attributes('FMLModType': 'MOD')
+    }
+    from('.') {
+        include '*__*'
+        include 'pack.mcmeta'
+        eachFile { details -> details.path = details.name.replace('__', '/') }
+        includeEmptyDirs = false
+    }
+}

@@ -1,0 +1,21 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "I",
+  "I",
+  "S"
+ ],
+ "key": {
+  "I": {
+   "item": "moonbound:silver_ingot"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "id": "moonbound:silver_sword",
+  "count": 1
+ }
+}

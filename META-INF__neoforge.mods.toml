@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT"
+
+[[mods]]
+modId="moonbound"
+version="1.1.0"
+displayName="Moonbound"
+description='''
+Werewolves in the style of a supernatural teen drama: bites, shifting, full moons, packs with alpha/beta/omega ranks, silver weapons and armor, wolfsbane and mountain ash barriers. Original content, no show characters.
+'''
+
+[[dependencies.moonbound]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.moonbound]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"

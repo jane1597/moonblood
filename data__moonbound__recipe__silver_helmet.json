@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "equipment",
+ "pattern": [
+  "III",
+  "I I"
+ ],
+ "key": {
+  "I": {
+   "item": "moonbound:silver_ingot"
+  }
+ },
+ "result": {
+  "id": "moonbound:silver_helmet",
+  "count": 1
+ }
+}
